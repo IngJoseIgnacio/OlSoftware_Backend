@@ -1,0 +1,32 @@
+﻿@using BlazorApp.Client.Services
+@inherits LayoutComponentBase
+@inject IAuthService AuthService
+@inject NavigationManager NavigationManager
+
+<div class="page">
+    <div class="sidebar">
+        <NavMenu />
+    </div>
+
+    <main>
+        <div class="top-row px-4">
+            <LoginDisplay />
+        </div>
+
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>
+
+@code {
+    protected override async Task OnInitializedAsync()
+    {
+        var isAuthenticated = await AuthService.IsAuthenticated();
+        if (!isAuthenticated && NavigationManager.Uri != NavigationManager.BaseUri + "login" &&
+            NavigationManager.Uri != NavigationManager.BaseUri + "register")
+        {
+            NavigationManager.NavigateTo("/login");
+        }
+    }
+}

@@ -1,0 +1,103 @@
+﻿@page "/products"
+@using BlazorApp.Client.Components
+@using BlazorApp.Client.Services
+@using BlazorApp.Shared.Models
+@inject IProductService ProductService
+@inject IAuthService AuthService
+@inject NavigationManager NavigationManager
+
+<PageTitle>Products - Ecommerce App</PageTitle>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1>Products</h1>
+        @if (isAdmin)
+        {
+            <button class="btn btn-primary" @onclick="NavigateToCreate">
+                <i class="bi bi-plus-circle"></i> Add Product
+            </button>
+        }
+    </div>
+
+    @if (isLoading)
+    {
+        <div class="text-center">
+            <div class="spinner-border" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+        </div>
+    }
+    else if (products.Count == 0)
+    {
+        <div class="alert alert-info">
+            No products found.
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var product in products)
+            {
+                <div class="col-md-4 mb-4">
+                    <ProductCard Product="product"
+                                 OnEdit="HandleEdit"
+                                 OnDelete="HandleDelete" />
+                </div>
+            }
+        </div>
+    }
+</div>
+
+@code {
+    private List<ProductModel> products = new();
+    private bool isLoading = true;
+    private bool isAdmin = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadProducts();
+        isAdmin = await AuthService.IsAdmin();
+    }
+
+    private async Task LoadProducts()
+    {
+        isLoading = true;
+        try
+        {
+            products = await ProductService.GetAllProducts();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error loading products: {ex.Message}");
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+
+    private void NavigateToCreate()
+    {
+        NavigationManager.NavigateTo("/product/create");
+    }
+
+    private void HandleEdit(ProductModel product)
+    {
+        NavigationManager.NavigateTo($"/product/edit/{product.Id}");
+    }
+
+    private async Task HandleDelete(ProductModel product)
+    {
+        if (await JSRuntime.InvokeAsync<bool>("confirm", $"Are you sure you want to delete {product.Name}?"))
+        {
+            var success = await ProductService.DeleteProduct(product.Id);
+            if (success)
+            {
+                await LoadProducts();
+            }
+        }
+    }
+
+    [Inject]
+    private IJSRuntime JSRuntime { get; set; } = default!;
+}

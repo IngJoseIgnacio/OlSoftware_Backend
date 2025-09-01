@@ -1,0 +1,83 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{408C7A48-413E-400A-B1ED-156CD19B7A8A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "database", "database", "{D6605E8A-29AC-46DA-8BC6-1BAEA811970A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docker", "docker", "{C4E1363F-F270-447F-992C-60BB34C3FC94}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway", "ApiGateway\ApiGateway.csproj", "{61E5F85C-24A9-413B-A552-504E33B7163D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserService", "UserService\UserService.csproj", "{3616FC91-B6CB-44DF-A6A2-79CDE93E2EA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductService", "ProductService\ProductService.csproj", "{6FFADE45-3764-41E2-A89E-B1F103E14769}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{CF165193-1F32-4DE0-B30E-54ECE1F3F714}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shared.Core", "Shared.Core\Shared.Core.csproj", "{B6FC3FD0-BF96-4C26-9883-F255F61C630F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shared.Infrastructure", "Shared.Infrastructure\Shared.Infrastructure.csproj", "{F60BACA7-8BB6-4103-9566-209B5719BA41}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Scripts", "Scripts", "{6CA32B5F-0F2A-4EB6-B65E-41F5A67DB684}"
+	ProjectSection(SolutionItems) = preProject
+		check-connection.ps1 = check-connection.ps1
+		check-services.ps1 = check-services.ps1
+		CreateDatabases.sql = CreateDatabases.sql
+		check-ports.ps1 = check-ports.ps1
+		generate-jwt-key.ps1 = generate-jwt-key.ps1
+		generate-jwt-key.sh = generate-jwt-key.sh
+		start-microservices.ps1 = start-microservices.ps1
+		start-services.ps1 = start-services.ps1
+		start-services.sh = start-services.sh
+		start-simple.ps1 = start-simple.ps1
+		start-single-window.ps1 = start-single-window.ps1
+		stop-services.ps1 = stop-services.ps1
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61E5F85C-24A9-413B-A552-504E33B7163D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61E5F85C-24A9-413B-A552-504E33B7163D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61E5F85C-24A9-413B-A552-504E33B7163D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61E5F85C-24A9-413B-A552-504E33B7163D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3616FC91-B6CB-44DF-A6A2-79CDE93E2EA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3616FC91-B6CB-44DF-A6A2-79CDE93E2EA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3616FC91-B6CB-44DF-A6A2-79CDE93E2EA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3616FC91-B6CB-44DF-A6A2-79CDE93E2EA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6FFADE45-3764-41E2-A89E-B1F103E14769}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FFADE45-3764-41E2-A89E-B1F103E14769}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FFADE45-3764-41E2-A89E-B1F103E14769}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FFADE45-3764-41E2-A89E-B1F103E14769}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6FC3FD0-BF96-4C26-9883-F255F61C630F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6FC3FD0-BF96-4C26-9883-F255F61C630F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6FC3FD0-BF96-4C26-9883-F255F61C630F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6FC3FD0-BF96-4C26-9883-F255F61C630F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F60BACA7-8BB6-4103-9566-209B5719BA41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F60BACA7-8BB6-4103-9566-209B5719BA41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F60BACA7-8BB6-4103-9566-209B5719BA41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F60BACA7-8BB6-4103-9566-209B5719BA41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{61E5F85C-24A9-413B-A552-504E33B7163D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{3616FC91-B6CB-44DF-A6A2-79CDE93E2EA0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{6FFADE45-3764-41E2-A89E-B1F103E14769} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B6FC3FD0-BF96-4C26-9883-F255F61C630F} = {CF165193-1F32-4DE0-B30E-54ECE1F3F714}
+		{F60BACA7-8BB6-4103-9566-209B5719BA41} = {CF165193-1F32-4DE0-B30E-54ECE1F3F714}
+		{6CA32B5F-0F2A-4EB6-B65E-41F5A67DB684} = {D6605E8A-29AC-46DA-8BC6-1BAEA811970A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3204E21-6E84-47B2-A5B6-7141EC352B66}
+	EndGlobalSection
+EndGlobal

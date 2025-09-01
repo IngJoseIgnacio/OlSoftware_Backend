@@ -1,0 +1,74 @@
+﻿@inherits LayoutComponentBase
+@using BlazorApp.Services
+@inject IAuthService AuthService
+@inject NavigationManager NavigationManager
+
+<div class="page">
+    <div class="sidebar">
+        <BlazorApp.Shared.NavMenu />
+    </div>
+
+    <main>
+        <div class="top-row px-4">
+            @if (isAuthenticated)
+            {
+                <span class="me-3">Hello, @userName!</span>
+                <a href="#" @onclick="Logout">Logout</a>
+            }
+            else
+            {
+                <a href="/login">Login</a>
+            }
+        </div>
+
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>
+
+@code {
+    private bool isAuthenticated = false;
+    private string userName = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            var token = await AuthService.GetToken();
+            isAuthenticated = !string.IsNullOrEmpty(token);
+            
+            if (isAuthenticated)
+            {
+                // Extraer el nombre de usuario del token (implementación básica)
+                userName = ExtractUsernameFromToken(token);
+            }
+        }
+        catch
+        {
+            isAuthenticated = false;
+        }
+    }
+
+    private async Task Logout()
+    {
+        await AuthService.Logout();
+        isAuthenticated = false;
+        userName = string.Empty;
+        NavigationManager.NavigateTo("/", true);
+    }
+
+    private string ExtractUsernameFromToken(string token)
+    {
+        try
+        {
+            var handler = new System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler();
+            var jwtToken = handler.ReadJwtToken(token);
+            return jwtToken.Claims.FirstOrDefault(c => c.Type == "email")?.Value ?? "User";
+        }
+        catch
+        {
+            return "User";
+        }
+    }
+}

@@ -1,0 +1,112 @@
+﻿@page "/products"
+@using BlazorApp.Models
+@using BlazorApp.Services
+@inject IProductService ProductService
+@inject NavigationManager NavigationManager
+
+<PageTitle>Products - IngresoSolution</PageTitle>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2><i class="oi oi-list-rich me-2"></i>Product List</h2>
+        <AuthorizeView>
+            <Authorized>
+                <a href="/products/new" class="btn btn-primary">
+                    <i class="oi oi-plus me-1"></i> Add New Product
+                </a>
+            </Authorized>
+        </AuthorizeView>
+    </div>
+
+    @if (products == null)
+    {
+        <div class="text-center mt-5">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <p class="mt-2">Loading products...</p>
+        </div>
+    }
+    else if (!products.Any())
+    {
+        <div class="alert alert-info text-center">
+            <i class="oi oi-info me-2"></i>No products found.
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Category</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var product in products)
+                    {
+                        <tr>
+                            <td>@product.Name</td>
+                            <td>@product.Price.ToString("C")</td>
+                            <td>@product.Category</td>
+                            <td>
+                                <span class="badge @(product.IsActive ? "bg-success" : "bg-secondary")">
+                                    @(product.IsActive ? "Active" : "Inactive")
+                                </span>
+                            </td>
+                            <td>
+                                <div class="btn-group btn-group-sm">
+                                    <button class="btn btn-info" @onclick="() => ViewProduct(product.Id)">
+                                        <i class="oi oi-eye"></i> View
+                                    </button>
+                                    <AuthorizeView Roles="Admin">
+                                        <Authorized>
+                                            <button class="btn btn-warning" @onclick="() => EditProduct(product.Id)">
+                                                <i class="oi oi-pencil"></i> Edit
+                                            </button>
+                                            <button class="btn btn-danger" @onclick="() => DeleteProduct(product.Id)">
+                                                <i class="oi oi-trash"></i> Delete
+                                            </button>
+                                        </Authorized>
+                                    </AuthorizeView>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>
+
+@code {
+    private IEnumerable<Product> products = new List<Product>();
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            products = await ProductService.GetProducts();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error loading products: {ex.Message}");
+        }
+    }
+
+    private void ViewProduct(Guid id) => NavigationManager.NavigateTo($"/products/{id}");
+    private void EditProduct(Guid id) => NavigationManager.NavigateTo($"/products/edit/{id}");
+    
+    private async void DeleteProduct(Guid id)
+    {
+        if (await ProductService.DeleteProduct(id))
+        {
+            products = await ProductService.GetProducts();
+            StateHasChanged();
+        }
+    }
+}

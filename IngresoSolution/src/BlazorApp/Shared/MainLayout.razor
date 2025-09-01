@@ -1,0 +1,44 @@
+﻿@using BlazorApp.Services
+@using Microsoft.AspNetCore.Components.Authorization
+@inherits LayoutComponentBase
+
+<div class="page">
+    <div class="sidebar">
+        <NavMenu />
+    </div>
+
+    <main>
+        <div class="top-row px-4">
+            <AuthorizeView>
+                <Authorized>
+                    <span class="me-2">Hello, @context.User.Identity.Name!</span>
+                    <a href="#" @onclick="Logout" class="btn btn-outline-secondary btn-sm">Logout</a>
+                </Authorized>
+                <NotAuthorized>
+                    <a href="/login" class="me-2">Login</a>
+                    <a href="/register">Register</a>
+                </NotAuthorized>
+            </AuthorizeView>
+        </div>
+
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>
+
+@code {
+    [Inject] private NavigationManager NavigationManager { get; set; } = null!;
+    [Inject] private IAuthService AuthService { get; set; } = null!;
+    [Inject] private AuthenticationStateProvider AuthStateProvider { get; set; } = null!;
+
+    private async Task Logout()
+    {
+        await AuthService.Logout();
+        if (AuthStateProvider is CustomAuthStateProvider customAuthStateProvider)
+        {
+            customAuthStateProvider.NotifyUserLogout();
+        }
+        NavigationManager.NavigateTo("/", true);
+    }
+}

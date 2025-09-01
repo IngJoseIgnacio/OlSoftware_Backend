@@ -1,0 +1,78 @@
+﻿@using BlazorApp.Shared.Models
+
+<EditForm Model="@Product" OnValidSubmit="@OnValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="mb-3">
+        <label for="name" class="form-label">Name *</label>
+        <InputText id="name" class="form-control" @bind-Value="Product.Name" />
+        <ValidationMessage For="@(() => Product.Name)" />
+    </div>
+
+    <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <InputTextArea id="description" class="form-control" rows="3" @bind-Value="Product.Description" />
+        <ValidationMessage For="@(() => Product.Description)" />
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="mb-3">
+                <label for="price" class="form-label">Price *</label>
+                <InputNumber id="price" class="form-control" @bind-Value="Product.Price" />
+                <ValidationMessage For="@(() => Product.Price)" />
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="mb-3">
+                <label for="stock" class="form-label">Stock *</label>
+                <InputNumber id="stock" class="form-control" @bind-Value="Product.Stock" />
+                <ValidationMessage For="@(() => Product.Stock)" />
+            </div>
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label for="category" class="form-label">Category *</label>
+        <InputText id="category" class="form-control" @bind-Value="Product.Category" />
+        <ValidationMessage For="@(() => Product.Category)" />
+    </div>
+
+    <div class="d-flex gap-2">
+        <button type="submit" class="btn btn-primary" disabled="@IsLoading">
+            @if (IsLoading)
+            {
+                <span class="spinner-border spinner-border-sm" role="status"></span>
+                <span> @LoadingText</span>
+            }
+            else
+            {
+                <span>@SubmitText</span>
+            }
+        </button>
+        <button type="button" class="btn btn-secondary" @onclick="OnCancel" disabled="@IsLoading">
+            Cancel
+        </button>
+    </div>
+</EditForm>
+
+@code {
+    [Parameter]
+    public ProductCreateModel Product { get; set; } = new();
+
+    [Parameter]
+    public string SubmitText { get; set; } = "Submit";
+
+    [Parameter]
+    public string LoadingText { get; set; } = "Processing...";
+
+    [Parameter]
+    public bool IsLoading { get; set; }
+
+    [Parameter]
+    public EventCallback OnValidSubmit { get; set; }
+
+    [Parameter]
+    public EventCallback OnCancel { get; set; }
+}

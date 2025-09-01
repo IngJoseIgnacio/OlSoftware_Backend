@@ -1,0 +1,33 @@
+2025-08-31 10:31:20.351 -05:00 [WRN] Overriding address(es) 'https://localhost:5001, http://localhost:5008'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-08-31 10:32:22.018 -05:00 [ERR] Error occurred while logging in user
+System.UnauthorizedAccessException: Invalid credentials
+   at UserService.Services.AuthService.LoginAsync(LoginRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Services\AuthService.cs:line 87
+2025-08-31 10:32:22.070 -05:00 [WRN] Login failed - invalid credentials
+System.UnauthorizedAccessException: Invalid credentials
+   at UserService.Services.AuthService.LoginAsync(LoginRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Services\AuthService.cs:line 87
+   at UserService.Controllers.AuthController.Login(LoginRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Controllers\AuthController.cs:line 59
+2025-08-31 10:32:50.571 -05:00 [ERR] Error occurred while logging in user
+System.UnauthorizedAccessException: Invalid credentials
+   at UserService.Services.AuthService.LoginAsync(LoginRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Services\AuthService.cs:line 87
+2025-08-31 10:32:50.620 -05:00 [WRN] Login failed - invalid credentials
+System.UnauthorizedAccessException: Invalid credentials
+   at UserService.Services.AuthService.LoginAsync(LoginRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Services\AuthService.cs:line 87
+   at UserService.Controllers.AuthController.Login(LoginRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Controllers\AuthController.cs:line 59
+2025-08-31 10:33:36.816 -05:00 [ERR] Error occurred while registering user
+System.ArgumentException: Password must be at least 8 characters long and contain uppercase, lowercase, digit, and special character
+   at UserService.Services.AuthService.RegisterAsync(RegisterRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Services\AuthService.cs:line 41
+2025-08-31 10:33:36.862 -05:00 [ERR] Error during registration
+System.ArgumentException: Password must be at least 8 characters long and contain uppercase, lowercase, digit, and special character
+   at UserService.Services.AuthService.RegisterAsync(RegisterRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Services\AuthService.cs:line 41
+   at UserService.Controllers.AuthController.Register(RegisterRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Controllers\AuthController.cs:line 34
+2025-08-31 10:34:59.974 -05:00 [ERR] Error occurred while registering user
+System.ArgumentException: Password must be at least 8 characters long and contain uppercase, lowercase, digit, and special character
+   at UserService.Services.AuthService.RegisterAsync(RegisterRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Services\AuthService.cs:line 41
+2025-08-31 10:35:00.018 -05:00 [ERR] Error during registration
+System.ArgumentException: Password must be at least 8 characters long and contain uppercase, lowercase, digit, and special character
+   at UserService.Services.AuthService.RegisterAsync(RegisterRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Services\AuthService.cs:line 41
+   at UserService.Controllers.AuthController.Register(RegisterRequest request) in C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\UserService\Controllers\AuthController.cs:line 34
+2025-08-31 10:35:24.175 -05:00 [INF] User registered successfully: JoseIg
+2025-08-31 10:35:54.765 -05:00 [INF] User logged in successfully: JoseIg
+2025-08-31 10:43:18.341 -05:00 [WRN] Overriding address(es) 'https://localhost:5001, http://localhost:5008'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-08-31 10:46:51.812 -05:00 [INF] User logged in successfully: JoseIg

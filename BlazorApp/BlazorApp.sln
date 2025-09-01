@@ -1,0 +1,64 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 16.0.0.0
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlazorApp.Server", "Server\BlazorApp.Server.csproj", "{197DE706-B8C7-4C91-8300-3ACCCD869A2D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlazorApp.Client", "Client\BlazorApp.Client.csproj", "{78A13658-CDC0-47B8-BEDC-CC67C887AB92}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BlazorApp.Shared", "Shared\BlazorApp.Shared.csproj", "{897D4044-1376-4FF0-A205-3E2A62E8BF0F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Debug|x64.Build.0 = Debug|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Debug|x86.Build.0 = Debug|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Release|x64.ActiveCfg = Release|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Release|x64.Build.0 = Release|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Release|x86.ActiveCfg = Release|Any CPU
+		{197DE706-B8C7-4C91-8300-3ACCCD869A2D}.Release|x86.Build.0 = Release|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Debug|x64.Build.0 = Debug|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Debug|x86.Build.0 = Debug|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Release|x64.ActiveCfg = Release|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Release|x64.Build.0 = Release|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Release|x86.ActiveCfg = Release|Any CPU
+		{78A13658-CDC0-47B8-BEDC-CC67C887AB92}.Release|x86.Build.0 = Release|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Debug|x64.Build.0 = Debug|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Debug|x86.Build.0 = Debug|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Release|x64.ActiveCfg = Release|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Release|x64.Build.0 = Release|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Release|x86.ActiveCfg = Release|Any CPU
+		{897D4044-1376-4FF0-A205-3E2A62E8BF0F}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {801A8D8A-E819-436D-B5FC-90250B407F75}
+	EndGlobalSection
+EndGlobal

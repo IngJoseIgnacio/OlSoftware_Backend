@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\services\\customauthstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\services\\customauthstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\components\\products\\productdetail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\components\\products\\productdetail.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\components\\products\\productform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\components\\products\\productform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\components\\products\\productlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\components\\products\\productlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\components\\auth\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\components\\auth\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\components\\auth\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\components\\auth\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|c:\\proyectos\\vacante\\olsoftware\\ingresosolution\\src\\blazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8D2E26-84D2-4C20-A639-E293B432751B}|src\\BlazorApp\\BlazorApp.csproj|solutionrelative:src\\blazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Models\\Product.cs",
+              "RelativeToolTip": "src\\BlazorApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T20:25:40.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\ProductService.cs",
+              "RelativeToolTip": "src\\BlazorApp\\Services\\ProductService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAxwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T20:24:31.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\IProductService.cs",
+              "RelativeToolTip": "src\\BlazorApp\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T20:24:23.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\AuthService.cs",
+              "RelativeToolTip": "src\\BlazorApp\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T20:20:57.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\IAuthService.cs",
+              "RelativeToolTip": "src\\BlazorApp\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T20:20:47.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomAuthStateProvider.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\CustomAuthStateProvider.cs",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Services\\CustomAuthStateProvider.cs",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Services\\CustomAuthStateProvider.cs",
+              "RelativeToolTip": "src\\BlazorApp\\Services\\CustomAuthStateProvider.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T20:20:35.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "src\\BlazorApp\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAuwI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-01T20:20:16.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductDetail.razor",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Products\\ProductDetail.razor",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Components\\Products\\ProductDetail.razor",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Products\\ProductDetail.razor",
+              "RelativeToolTip": "src\\BlazorApp\\Components\\Products\\ProductDetail.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:18:34.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductForm.razor",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Products\\ProductForm.razor",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Components\\Products\\ProductForm.razor",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Products\\ProductForm.razor",
+              "RelativeToolTip": "src\\BlazorApp\\Components\\Products\\ProductForm.razor",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAFAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:17:46.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductList.razor",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Products\\ProductList.razor",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Components\\Products\\ProductList.razor",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Products\\ProductList.razor",
+              "RelativeToolTip": "src\\BlazorApp\\Components\\Products\\ProductList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:17:13.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Register.razor",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Auth\\Register.razor",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Components\\Auth\\Register.razor",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Auth\\Register.razor",
+              "RelativeToolTip": "src\\BlazorApp\\Components\\Auth\\Register.razor",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAIgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:16:06.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Auth\\Login.razor",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Components\\Auth\\Login.razor",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Auth\\Login.razor",
+              "RelativeToolTip": "src\\BlazorApp\\Components\\Auth\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:15:26.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "src\\BlazorApp\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:15:13.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Shared\\MainLayout.razor",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Shared\\MainLayout.razor",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Shared\\MainLayout.razor",
+              "RelativeToolTip": "src\\BlazorApp\\Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:14:32.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\App.razor",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\App.razor",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\App.razor",
+              "RelativeToolTip": "src\\BlazorApp\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:13:12.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Program.cs",
+              "RelativeDocumentMoniker": "src\\BlazorApp\\Program.cs",
+              "ToolTip": "C:\\Proyectos\\Vacante\\OlSoftware\\IngresoSolution\\src\\BlazorApp\\Program.cs",
+              "RelativeToolTip": "src\\BlazorApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T20:13:00.278Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

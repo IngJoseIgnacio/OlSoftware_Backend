@@ -1,0 +1,56 @@
+﻿<div class="top-row ps-3 navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/">IngresoSolution</a>
+        <button class="navbar-toggler" @onclick="ToggleNavMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </div>
+</div>
+
+<div class="@NavMenuCssClass" @onclick="ToggleNavMenu">
+    <nav class="flex-column">
+        <div class="nav-item px-3">
+            <a class="nav-link" href="/">
+                <span class="oi oi-home"></span> Home
+            </a>
+        </div>
+
+        <AuthorizeView>
+            <Authorized>
+                <div class="nav-item px-3">
+                    <a class="nav-link" href="/products">
+                        <span class="oi oi-list-rich"></span> Products
+                    </a>
+                </div>
+                <div class="nav-item px-3">
+                    <a class="nav-link" href="/products/new">
+                        <span class="oi oi-plus"></span> Add Product
+                    </a>
+                </div>
+            </Authorized>
+            <NotAuthorized>
+                <div class="nav-item px-3">
+                    <a class="nav-link" href="/login">
+                        <span class="oi oi-account-login"></span> Login
+                    </a>
+                </div>
+                <div class="nav-item px-3">
+                    <a class="nav-link" href="/register">
+                        <span class="oi oi-person"></span> Register
+                    </a>
+                </div>
+            </NotAuthorized>
+        </AuthorizeView>
+    </nav>
+</div>
+
+@code {
+    private bool collapseNavMenu = true;
+
+    private string? NavMenuCssClass => collapseNavMenu ? "collapse" : null;
+
+    private void ToggleNavMenu()
+    {
+        collapseNavMenu = !collapseNavMenu;
+    }
+}

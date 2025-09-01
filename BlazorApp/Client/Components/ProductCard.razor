@@ -1,0 +1,60 @@
+﻿@using BlazorApp.Shared.Models
+
+<div class="card h-100 product-card">
+    <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start mb-2">
+            <h5 class="card-title">@Product.Name</h5>
+            <span class="badge @GetStockBadgeClass()">@GetStockStatus()</span>
+        </div>
+
+        <h6 class="card-subtitle mb-2 text-muted">@Product.Category</h6>
+
+        <p class="card-text">@Product.Description</p>
+
+        <div class="d-flex justify-content-between align-items-center">
+            <span class="h5 text-primary">@Product.Price.ToString("C")</span>
+            <small class="text-muted">Stock: @Product.Stock</small>
+        </div>
+    </div>
+
+    @if (OnEdit != null || OnDelete != null)
+    {
+        <div class="card-footer">
+            <div class="d-flex gap-2">
+                @if (OnEdit != null)
+                {
+                    <button class="btn btn-outline-primary btn-sm" @onclick="() => OnEdit?.Invoke(Product)">
+                        Edit
+                    </button>
+                }
+                @if (OnDelete != null)
+                {
+                    <button class="btn btn-outline-danger btn-sm" @onclick="async () => await OnDelete?.Invoke(Product)">
+                        Delete
+                    </button>
+                }
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    [Parameter]
+    public ProductModel Product { get; set; } = default!;
+
+    [Parameter]
+    public Action<ProductModel>? OnEdit { get; set; }
+
+    [Parameter]
+    public Func<ProductModel, Task>? OnDelete { get; set; }
+
+    private string GetStockStatus()
+    {
+        return Product.Stock > 0 ? "In Stock" : "Out of Stock";
+    }
+
+    private string GetStockBadgeClass()
+    {
+        return Product.Stock > 0 ? "bg-success" : "bg-danger";
+    }
+}

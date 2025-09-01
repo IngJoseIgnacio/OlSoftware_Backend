@@ -1,0 +1,60 @@
+﻿@page "/"
+@using BlazorApp.Models
+@using BlazorApp.Services
+@inject IProductService ProductService
+
+<PageTitle>Home - IngresoSolution</PageTitle>
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-8">
+            <h1>Welcome to IngresoSolution</h1>
+            <p class="lead">Manage your products with our easy-to-use interface</p>
+            
+            <AuthorizeView>
+                <Authorized>
+                    <div class="mt-4">
+                        <h3>Quick Actions</h3>
+                        <div class="d-grid gap-2 d-md-block">
+                            <a href="/products" class="btn btn-primary me-2">View Products</a>
+                            <a href="/products/new" class="btn btn-success">Add New Product</a>
+                        </div>
+                    </div>
+                </Authorized>
+                <NotAuthorized>
+                    <div class="alert alert-info mt-4">
+                        <h4>Get Started</h4>
+                        <p>Please <a href="/login" class="alert-link">login</a> or <a href="/register" class="alert-link">register</a> to access the product management features.</p>
+                    </div>
+                </NotAuthorized>
+            </AuthorizeView>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5>System Status</h5>
+                </div>
+                <div class="card-body">
+                    <AuthorizeView>
+                        <Authorized>
+                            <p class="text-success">✅ You are logged in</p>
+                            <p>Access full product management capabilities</p>
+                        </Authorized>
+                        <NotAuthorized>
+                            <p class="text-warning">⚠️ Not logged in</p>
+                            <p>Limited access to features</p>
+                        </NotAuthorized>
+                    </AuthorizeView>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    protected override async Task OnInitializedAsync()
+    {
+        // Puedes agregar lógica de inicialización aquí si es necesario
+    }
+}

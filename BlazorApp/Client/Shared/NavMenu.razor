@@ -1,0 +1,62 @@
+﻿@using BlazorApp.Client.Services
+@inject IAuthService AuthService
+@inject NavigationManager NavigationManager
+
+<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/">Ecommerce App</a>
+        <button title="Navigation menu" class="navbar-toggler" @onclick="ToggleNavMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </div>
+</div>
+
+<div class="@NavMenuCssClass" @onclick="ToggleNavMenu">
+    <nav class="flex-column">
+        <div class="nav-item px-3">
+            <a class="nav-link" href="/">
+                <span class="oi oi-home" aria-hidden="true"></span> Home
+            </a>
+        </div>
+
+        @if (isAuthenticated)
+        {
+            <div class="nav-item px-3">
+                <a class="nav-link" href="/products">
+                    <span class="oi oi-list-rich" aria-hidden="true"></span> Products
+                </a>
+            </div>
+
+            @if (isAdmin)
+            {
+                <div class="nav-item px-3">
+                    <a class="nav-link" href="/product/create">
+                        <span class="oi oi-plus" aria-hidden="true"></span> Add Product
+                    </a>
+                </div>
+            }
+        }
+    </nav>
+</div>
+
+@code {
+    private bool collapseNavMenu = true;
+    private bool isAuthenticated = false;
+    private bool isAdmin = false;
+
+    private string NavMenuCssClass => collapseNavMenu ? "collapse" : null;
+
+    private void ToggleNavMenu()
+    {
+        collapseNavMenu = !collapseNavMenu;
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        isAuthenticated = await AuthService.IsAuthenticated();
+        if (isAuthenticated)
+        {
+            isAdmin = await AuthService.IsAdmin();
+        }
+    }
+}

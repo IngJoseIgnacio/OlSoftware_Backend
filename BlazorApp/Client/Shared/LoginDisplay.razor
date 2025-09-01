@@ -1,0 +1,45 @@
+﻿@using BlazorApp.Client.Services
+@using BlazorApp.Shared.Models
+@inject IAuthService AuthService
+@inject NavigationManager NavigationManager
+
+<div class="d-flex align-items-center">
+    @if (isAuthenticated)
+    {
+        <span class="me-3">Welcome, @userInfo?.Username</span>
+        @if (isAdmin)
+        {
+            <span class="badge bg-danger me-3">Admin</span>
+        }
+        <button class="btn btn-outline-light btn-sm" @onclick="async () => await Logout()">
+            Logout
+        </button>
+    }
+    else
+    {
+        <a href="/login" class="btn btn-primary me-2">Login</a>
+        <a href="/register" class="btn btn-outline-light">Register</a>
+    }
+</div>
+
+@code {
+    private bool isAuthenticated = false;
+    private bool isAdmin = false;
+    private UserInfo? userInfo;
+
+    protected override async Task OnInitializedAsync()
+    {
+        isAuthenticated = await AuthService.IsAuthenticated();
+        if (isAuthenticated)
+        {
+            userInfo = await AuthService.GetCurrentUser();
+            isAdmin = await AuthService.IsAdmin();
+        }
+    }
+
+    private async Task Logout()
+    {
+        await AuthService.Logout();
+        NavigationManager.NavigateTo("/", true);
+    }
+}

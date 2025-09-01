@@ -1,0 +1,138 @@
+﻿@page "/products/new"
+@page "/products/edit/{Id}"
+@using BlazorApp.Models
+@using BlazorApp.Services
+@inject IProductService ProductService
+@inject NavigationManager NavigationManager
+
+<PageTitle>@Title - IngresoSolution</PageTitle>
+
+<div class="container mt-4">
+    <h2><i class="oi oi-pencil me-2"></i>@Title</h2>
+
+    <div class="card">
+        <div class="card-body">
+            <EditForm Model="@Product" OnValidSubmit="@HandleValidSubmit">
+                <DataAnnotationsValidator />
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Product Name *</label>
+                            <InputText id="name" @bind-Value="@Product.Name" class="form-control" />
+                            <ValidationMessage For="@(() => Product.Name)" class="text-danger" />
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="price" class="form-label">Price *</label>
+                            <InputNumber id="price" @bind-Value="@Product.Price" class="form-control" />
+                            <ValidationMessage For="@(() => Product.Price)" class="text-danger" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="description" class="form-label">Description</label>
+                    <InputTextArea id="description" @bind-Value="@Product.Description" class="form-control" rows="3" />
+                    <ValidationMessage For="@(() => Product.Description)" class="text-danger" />
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="category" class="form-label">Category *</label>
+                            <InputText id="category" @bind-Value="@Product.Category" class="form-control" />
+                            <ValidationMessage For="@(() => Product.Category)" class="text-danger" />
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="isActive" class="form-label">Status</label>
+                            <div class="form-check form-switch mt-2">
+                                <InputCheckbox id="isActive" @bind-Value="@Product.IsActive" class="form-check-input" />
+                                <label class="form-check-label" for="isActive">
+                                    @(Product.IsActive ? "Active" : "Inactive")
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary" disabled="@isLoading">
+                        @if (isLoading)
+                        {
+                            <span class="spinner-border spinner-border-sm me-2" role="status"></span>
+                        }
+                        Save Product
+                    </button>
+                    <button type="button" class="btn btn-secondary" @onclick="Cancel">Cancel</button>
+                </div>
+            </EditForm>
+
+            @if (!string.IsNullOrEmpty(errorMessage))
+            {
+                <div class="alert alert-danger mt-3">
+                    <i class="oi oi-warning"></i> @errorMessage
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public Guid Id { get; set; }
+
+    private Product Product { get; set; } = new();
+    private string errorMessage = string.Empty;
+    private bool isLoading = false;
+    private bool isEditMode => Id != Guid.Empty;
+
+    private string Title => isEditMode ? "Edit Product" : "Create Product";
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (isEditMode)
+        {
+            try
+            {
+                Product = await ProductService.GetProductById(Id);
+            }
+            catch (Exception ex)
+            {
+                errorMessage = $"Error loading product: {ex.Message}";
+            }
+        }
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        isLoading = true;
+        errorMessage = string.Empty;
+
+        try
+        {
+            if (isEditMode)
+            {
+                await ProductService.UpdateProduct(Id, Product);
+            }
+            else
+            {
+                await ProductService.CreateProduct(Product);
+            }
+
+            NavigationManager.NavigateTo("/products");
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"Error saving product: {ex.Message}";
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+
+    private void Cancel() => NavigationManager.NavigateTo("/products");
+}

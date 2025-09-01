@@ -1,0 +1,12 @@
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\bin\Debug\net8.0\Shared.Core.deps.json
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\bin\Debug\net8.0\Shared.Core.dll
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\bin\Debug\net8.0\Shared.Core.pdb
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\obj\Debug\net8.0\Shared.Core.csproj.AssemblyReference.cache
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\obj\Debug\net8.0\Shared.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\obj\Debug\net8.0\Shared.Core.AssemblyInfoInputs.cache
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\obj\Debug\net8.0\Shared.Core.AssemblyInfo.cs
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\obj\Debug\net8.0\Shared.Core.csproj.CoreCompileInputs.cache
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\obj\Debug\net8.0\Shared.Core.dll
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\obj\Debug\net8.0\refint\Shared.Core.dll
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\obj\Debug\net8.0\Shared.Core.pdb
+C:\Proyectos\Vacante\OlSoftware\EcommerceMicroservices\Shared.Core\obj\Debug\net8.0\ref\Shared.Core.dll

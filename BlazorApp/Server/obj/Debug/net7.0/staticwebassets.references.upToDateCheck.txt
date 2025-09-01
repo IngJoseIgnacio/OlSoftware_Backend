@@ -1,0 +1,1 @@
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Client\obj\Debug\net7.0\staticwebassets.build.json

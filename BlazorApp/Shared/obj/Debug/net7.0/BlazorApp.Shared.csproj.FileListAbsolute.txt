@@ -1,0 +1,11 @@
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\bin\Debug\net7.0\BlazorApp.Shared.deps.json
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\bin\Debug\net7.0\BlazorApp.Shared.dll
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\bin\Debug\net7.0\BlazorApp.Shared.pdb
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\obj\Debug\net7.0\BlazorApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\obj\Debug\net7.0\BlazorApp.Shared.AssemblyInfoInputs.cache
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\obj\Debug\net7.0\BlazorApp.Shared.AssemblyInfo.cs
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\obj\Debug\net7.0\BlazorApp.Shared.csproj.CoreCompileInputs.cache
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\obj\Debug\net7.0\BlazorApp.Shared.dll
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\obj\Debug\net7.0\refint\BlazorApp.Shared.dll
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\obj\Debug\net7.0\BlazorApp.Shared.pdb
+C:\Proyectos\Vacante\OlSoftware\PruebaTecncaOlSoftware\BlazorApp\Shared\obj\Debug\net7.0\ref\BlazorApp.Shared.dll

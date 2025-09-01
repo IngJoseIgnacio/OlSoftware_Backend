@@ -1,0 +1,11 @@
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\bin\Debug\net9.0\Shared.deps.json
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\bin\Debug\net9.0\Shared.dll
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\bin\Debug\net9.0\Shared.pdb
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\obj\Debug\net9.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\obj\Debug\net9.0\Shared.AssemblyInfoInputs.cache
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\obj\Debug\net9.0\Shared.AssemblyInfo.cs
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\obj\Debug\net9.0\Shared.csproj.CoreCompileInputs.cache
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\obj\Debug\net9.0\Shared.dll
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\obj\Debug\net9.0\refint\Shared.dll
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\obj\Debug\net9.0\Shared.pdb
+C:\Proyectos\Vacante\OlSoftware\IngresoSolution\src\Shared\obj\Debug\net9.0\ref\Shared.dll

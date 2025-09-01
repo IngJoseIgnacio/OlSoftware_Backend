@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "src\\ApiGateway\\ApiGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\UserService\\UserService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\ProductService\\ProductService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\BlazorApp\\BlazorApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

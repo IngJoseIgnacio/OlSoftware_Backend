@@ -1,0 +1,2 @@
+2025-08-31 12:08:26.594 -05:00 [WRN] Overriding address(es) 'https://localhost:5002, http://localhost:5003'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2025-08-31 13:13:20.941 -05:00 [WRN] Overriding address(es) 'https://localhost:5002, http://localhost:5003'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
